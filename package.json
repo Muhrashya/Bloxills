@@ -1,0 +1,34 @@
+{
+  "name": "bloxills",
+  "version": "3.2.0",
+  "description": "29-skill multi-agent Roblox Studio & Luau suite with Texture-First realistic PBR pipeline, smear & pro VFX, dedicated SFX & Foley, jelly UI motion, 3D objects, map optimization, combat, security, and 50+ rule auditing.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Muhrashya/Bloxills.git"
+  },
+  "bin": {
+    "bloxills": "./scripts/bloxills.mjs"
+  },
+  "scripts": {
+    "validate": "python scripts/validate_skills.py",
+    "export": "python scripts/export_universal_prompt.py --format all",
+    "route": "python scripts/bloxills_route.py",
+    "audit": "python scripts/bloxills_audit.py"
+  },
+  "keywords": [
+    "roblox",
+    "roblox-studio",
+    "luau",
+    "agent-skills",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "codex",
+    "chatgpt",
+    "deepseek",
+    "antigravity",
+    "mcp"
+  ]
+}

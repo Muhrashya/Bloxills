@@ -1,0 +1,14 @@
+---
+description: Auto-route Roblox Studio, Luau, and /bloxills requests through the Bloxills 29-skill suite
+globs: ["**/*.luau", "**/*.lua", "**/*.rbxlx", "**/default.project.json", "**/wally.toml", "**/pesde.toml"]
+alwaysApply: false
+---
+
+# Bloxills Auto-Router Rule (Cursor)
+
+When working on Roblox Studio / Luau files or when the user writes `/bloxills ...`:
+- Read `bloxills/SKILL.md` (`.cursor/skills/bloxills/SKILL.md` or `skills/bloxills/SKILL.md`) and route to the exact matching `bloxills-*` specialist skills.
+- For vague new systems, run `bloxills-grill` (frontier decision rounds with recommendations) before editing.
+- Never use deprecated APIs (`wait`, `spawn`, `delay`, `Lighting.Technology`, `Ray.new`, `Humanoid:LoadAnimation`, `Instance.new(class, parent)`).
+- Never trust client prices, rewards, damage, or admin flags; always validate finite numbers (`v == v and math.abs(v) < math.huge`), types, ranges, and rate limits server-side.
+- Verify finished work with `bloxills-audit` (`scripts/bloxills_audit.py` + Spec-Match check).

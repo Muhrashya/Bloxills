@@ -1,0 +1,27 @@
+{
+  "name": "bloxills",
+  "version": "3.2.0",
+  "description": "29-skill Roblox Studio & Luau suite with Texture-First realistic PBR pipeline, smear & pro VFX, dedicated SFX/Foley, /setup-bloxills onboarding, /bloxills auto-routing, jelly UI motion, 3D objects, map optimization, combat, security & audit.",
+  "author": {
+    "name": "Bloxills"
+  },
+  "homepage": "https://github.com/Muhrashya/Bloxills",
+  "repository": "https://github.com/Muhrashya/Bloxills",
+  "license": "MIT",
+  "keywords": [
+    "roblox",
+    "roblox-studio",
+    "luau",
+    "ui",
+    "vfx",
+    "sfx",
+    "textures",
+    "maps",
+    "optimization",
+    "security",
+    "audit",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "commands": "./adapters/claude/commands/"
+}

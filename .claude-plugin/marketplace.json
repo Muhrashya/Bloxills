@@ -1,0 +1,23 @@
+{
+  "name": "bloxills",
+  "description": "29 pure Roblox Studio & Luau skills with Texture-First PBR, smear/pro VFX, dedicated SFX & Foley, /setup-bloxills, and /bloxills auto-routing.",
+  "owner": {
+    "name": "Bloxills"
+  },
+  "plugins": [
+    {
+      "name": "bloxills",
+      "source": "./",
+      "description": "29 pure Roblox Studio & Luau skills: Texture-First realistic PBR, smear & pro VFX, dedicated SFX/Foley, audio buses, jelly UI motion, 3D objects, maps, optimization, combat, quests, physics, NPC AI, economy, DB, security, admin & audit.",
+      "category": "development",
+      "tags": [
+        "roblox",
+        "roblox-studio",
+        "luau",
+        "gamedev",
+        "vfx",
+        "sfx"
+      ]
+    }
+  ]
+}

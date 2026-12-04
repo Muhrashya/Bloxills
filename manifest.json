@@ -1,0 +1,276 @@
+{
+  "name": "bloxills",
+  "version": "3.2.0",
+  "description": "29-skill multi-agent Roblox Studio & Luau suite with Texture-First realistic PBR pipeline, smear/pro VFX, dedicated SFX & Foley, jelly UI motion, 3D objects, map optimization, combat, security, and 50+ rule auditing.",
+  "command": "/bloxills",
+  "setupCommand": "/setup-bloxills",
+  "supportedAgents": [
+    "antigravity",
+    "claude-code",
+    "codex",
+    "chatgpt",
+    "cursor",
+    "windsurf",
+    "deepseek",
+    "cline",
+    "roo-code",
+    "github-copilot",
+    "gemini-cli",
+    "opencode",
+    "amp",
+    "kilo-code",
+    "factory-droid",
+    "kiro",
+    "junie",
+    "goose",
+    "qwen-code",
+    "continue",
+    "crush",
+    "trae",
+    "augment",
+    "openhands",
+    "devin",
+    "mistral-vibe",
+    "qoder",
+    "codebuddy",
+    "tabnine",
+    "rovodev",
+    "iflow",
+    "pi",
+    "roblox-studio-mcp"
+  ],
+  "skills": [
+    {
+      "name": "setup-bloxills",
+      "path": "skills/setup-bloxills",
+      "phase": 0,
+      "role": "bootstrap",
+      "aliases": ["setup-bloxills", "init-bloxills", "bootstrap"],
+      "keywords": ["setup-bloxills", "setup bloxills", "bootstrap bloxills", "configure bloxills", "init bloxills"]
+    },
+    {
+      "name": "bloxills",
+      "path": "skills/bloxills",
+      "phase": 0,
+      "role": "router",
+      "aliases": ["router", "help", "build"],
+      "keywords": ["bloxills", "roblox", "studio", "luau"]
+    },
+    {
+      "name": "bloxills-grill",
+      "path": "skills/bloxills-grill",
+      "phase": 1,
+      "role": "planner",
+      "aliases": ["grill", "grill-me", "plan", "spec", "prd", "gdd", "ideas", "interview"],
+      "keywords": ["grill", "grill me", "design tree", "plan", "prd", "gdd", "spec", "brainstorm", "interview", "requirements", "milestones", "matt pocock", "game idea", "game ideas", "pitch", "concept"]
+    },
+    {
+      "name": "bloxills-community",
+      "path": "skills/bloxills-community",
+      "phase": 1,
+      "role": "domain",
+      "aliases": ["community", "genre", "genres"],
+      "keywords": ["simulator", "tycoon", "battlegrounds", "anime game", "rpg", "fps", "horror", "obby", "parkour", "roleplay", "hangout", "tower defense", "racing", "ugc", "retention", "community", "front page", "onboarding", "codes", "friend boost"]
+    },
+    {
+      "name": "bloxills-architecture",
+      "path": "skills/bloxills-architecture",
+      "phase": 2,
+      "role": "domain",
+      "aliases": ["arch", "architecture", "luau", "net", "refactor"],
+      "keywords": ["luau", "strict", "rojo", "argon", "wally", "pesde", "jecs", "ecs", "blink", "bytenet", "replica", "charm", "trove", "janitor", "architecture", "framework", "bootstrapper", "modular", "refactor", "tech debt"]
+    },
+    {
+      "name": "bloxills-database",
+      "path": "skills/bloxills-database",
+      "phase": 3,
+      "role": "domain",
+      "aliases": ["db", "database", "data", "datastore", "persistence"],
+      "keywords": ["database", "datastore", "profilestore", "profileservice", "ordereddatastore", "memorystore", "messagingservice", "leaderboard", "save", "saving", "persistence", "session lock", "migration", "schema", "gdpr", "backup", "rollback", "inventory data"]
+    },
+    {
+      "name": "bloxills-economy",
+      "path": "skills/bloxills-economy",
+      "phase": 4,
+      "role": "domain",
+      "aliases": ["economy", "econ", "monetization", "shop", "gacha"],
+      "keywords": ["economy", "economics", "currency", "cash", "coins", "gems", "faucet", "sink", "inflation", "progression", "curve", "rebirth", "prestige", "monetization", "robux", "gamepass", "devproduct", "developer product", "processreceipt", "policyservice", "gacha", "egg", "hatch", "crate", "odds", "lootbox", "starter pack", "trade", "trading", "analyticsservice", "configservice", "price", "shop", "upgrade", "rewarded video", "ads"]
+    },
+    {
+      "name": "bloxills-security",
+      "path": "skills/bloxills-security",
+      "phase": 5,
+      "role": "domain",
+      "aliases": ["security", "sec", "antiexploit", "bug", "debug", "fix", "asset-audit", "toolbox", "free-model"],
+      "keywords": ["security", "exploit", "anti-exploit", "antiexploit", "anticheat", "anti-cheat", "hack", "hacker", "bug", "debug", "fix", "dupe", "duplication", "remote", "remoteevent", "remotefunction", "validation", "sanitize", "nan", "rate limit", "backdoor", "malware", "virus", "require", "noclip", "fly", "speedhack", "memory leak", "leak", "crash", "desync", "creator store", "toolbox", "free model", "free models", "quarantine", "obfuscated", "getsecret"]
+    },
+    {
+      "name": "bloxills-combat",
+      "path": "skills/bloxills-combat",
+      "phase": 6,
+      "role": "domain",
+      "aliases": ["combat", "weapons", "abilities", "pvp"],
+      "keywords": ["combat", "melee", "ranged", "weapon", "weapons", "gun", "guns", "rifle", "pistol", "shotgun", "recoil", "reload", "ammo", "ability", "abilities", "skill moveset", "hitbox", "hitboxes", "damage", "crit", "stamina", "cooldown", "status effect", "burn", "stun", "stunlock", "parry", "block", "evasive", "iframes", "ragdoll", "kill credit", "pvp"]
+    },
+    {
+      "name": "bloxills-quests",
+      "path": "skills/bloxills-quests",
+      "phase": 6,
+      "role": "domain",
+      "aliases": ["quests", "quest", "achievements", "battlepass", "index"],
+      "keywords": ["quest", "quests", "achievement", "achievements", "daily rewards", "daily quests", "weekly quests", "battlepass", "season pass", "collection", "index", "milestone", "objective", "streak", "day 7", "day 3", "badge", "badges"]
+    },
+    {
+      "name": "bloxills-physics",
+      "path": "skills/bloxills-physics",
+      "phase": 7,
+      "role": "domain",
+      "aliases": ["physics", "phys", "constraints", "vehicle", "projectile"],
+      "keywords": ["physics", "raycast", "shapecast", "spherecast", "blockcast", "collision", "collision group", "collisionsummaries", "bindtocollisionsummaries", "linearvelocity", "alignposition", "alignorientation", "vectorforce", "hinge", "springconstraint", "constraint", "constraints", "network owner", "network ownership", "vehicle", "car", "chassis", "projectile", "arrow", "bullet", "knockback", "fling", "jitter", "server authority", "authoritymode", "bindtosimulation"]
+    },
+    {
+      "name": "bloxills-npc-ai",
+      "path": "skills/bloxills-npc-ai",
+      "phase": 8,
+      "role": "domain",
+      "aliases": ["npc", "ai", "pathfinding", "enemy", "mob", "pet", "boss"],
+      "keywords": ["npc", "npcs", "enemy", "enemies", "boss", "boss ai", "mob", "mobs", "pet follower", "pets", "follower", "pathfinding", "pathfindingservice", "navmesh", "pathfindingmodifier", "pathfindinglink", "state machine", "behavior tree", "aggro", "chase", "patrol", "spawner", "wave", "zombie", "shopkeeper"]
+    },
+    {
+      "name": "bloxills-matchmaking",
+      "path": "skills/bloxills-matchmaking",
+      "phase": 9,
+      "role": "domain",
+      "aliases": ["match", "matchmaking", "teleport", "party", "lobby"],
+      "keywords": ["teleport", "teleportservice", "teleportasync", "reservedserver", "reservedserverid", "matchmaking", "matchmakingservice", "party", "queue", "multi-place", "sub-place", "dungeon", "raid", "server browser", "vip server", "jobid", "serverregion"]
+    },
+    {
+      "name": "bloxills-chat",
+      "path": "skills/bloxills-chat",
+      "phase": 10,
+      "role": "domain",
+      "aliases": ["chat", "textchat", "filter", "text"],
+      "keywords": ["chat", "textchatservice", "textchannel", "textchatcommand", "textchannelwindow", "bubble chat", "quick words", "textservice", "filterstring", "text filter", "filtering", "pet name", "sign text", "clan name", "guild name", "chat tag", "chat command", "whisper"]
+    },
+    {
+      "name": "bloxills-input",
+      "path": "skills/bloxills-input",
+      "phase": 11,
+      "role": "domain",
+      "aliases": ["input", "controls", "keybinds", "gamepad", "touch"],
+      "keywords": ["input", "controls", "keybind", "keybinds", "hotkey", "inputactionsystem", "inputcontext", "inputaction", "inputbinding", "preferredinput", "userinputservice", "contextactionservice", "gamepad", "controller", "console controls", "touch button", "haptic", "haptics", "shift lock", "mouse lock"]
+    },
+    {
+      "name": "bloxills-textures",
+      "path": "skills/bloxills-textures",
+      "phase": 12,
+      "role": "domain",
+      "aliases": ["texture", "textures", "pbr", "material", "materials", "realistic"],
+      "keywords": ["texture", "textures", "texture first", "pbr", "realistic", "photorealistic", "surfaceappearance", "materialvariant", "albedo", "normal map", "roughness", "metalness", "trim sheet", "stud texture", "decal", "grime", "weathering", "texel", "editableimage", "material", "materials", "pixel art", "resamplemode", "colormapcontent", "vfx texture"]
+    },
+    {
+      "name": "bloxills-lighting",
+      "path": "skills/bloxills-lighting",
+      "phase": 13,
+      "role": "domain",
+      "aliases": ["lighting", "light", "grading", "color-grading", "atmosphere"],
+      "keywords": ["lighting", "light", "color grading", "colorgrading", "colorcorrection", "colorgradingeffect", "atmosphere", "sky", "skybox", "clouds", "bloom", "sunrays", "depthoffield", "lightingstyle", "lightattenuationmode", "unified lighting", "future lighting", "shadowmap", "fog", "time of day", "day night", "sunset", "golden hour", "night", "post processing"]
+    },
+    {
+      "name": "bloxills-maps",
+      "path": "skills/bloxills-maps",
+      "phase": 14,
+      "role": "domain",
+      "aliases": ["map", "maps", "level", "world", "biome"],
+      "keywords": ["map", "maps", "level design", "level", "world", "biome", "corridor", "hub", "arena", "greybox", "graybox", "sightline", "landmark", "stud", "voxel", "terrain", "expanded terrain", "spawn", "checkpoint", "environment layout"]
+    },
+    {
+      "name": "bloxills-objects",
+      "path": "skills/bloxills-objects",
+      "phase": 15,
+      "role": "domain",
+      "aliases": ["object", "objects", "prop", "props", "build-object"],
+      "keywords": ["object", "objects", "prop", "props", "make an object", "build object", "stall", "shop stall", "booth", "bench", "training bench", "chest", "door", "gate", "fence", "pedestal", "furniture", "weapon model", "sword model", "bow model", "crate", "lantern", "proceduralmodel", "geometryservice", "subtractasync", "fragmentasync", "shatter", "destructible", "weldconstraint", "worldpivot", "pivotto", "proximityprompt"]
+    },
+    {
+      "name": "bloxills-sculpting",
+      "path": "skills/bloxills-sculpting",
+      "phase": 16,
+      "role": "domain",
+      "aliases": ["sculpt", "sculpting", "model", "blender", "mesh"],
+      "keywords": ["sculpt", "sculpting", "blender", "3d model", "modeling", "retopo", "retopology", "meshpart", "mesh", "fbx", "gltf", "glb", "csg", "union", "editablemesh", "uv", "unwrap", "bake", "rigging", "low-poly", "low poly", "high-poly", "triangles", "tris"]
+    },
+    {
+      "name": "bloxills-weather",
+      "path": "skills/bloxills-weather",
+      "phase": 17,
+      "role": "domain",
+      "aliases": ["weather", "storm", "rain", "snow", "wind"],
+      "keywords": ["weather", "rain", "storm", "thunderstorm", "lightning", "snow", "blizzard", "sandstorm", "globalwind", "wind", "wet", "puddle", "shelter", "seasons", "dynamic weather"]
+    },
+    {
+      "name": "bloxills-optimization",
+      "path": "skills/bloxills-optimization",
+      "phase": 18,
+      "role": "domain",
+      "aliases": ["optimize", "optimization", "opt", "perf", "performance", "fps", "lag"],
+      "keywords": ["optimize", "optimization", "optimizations", "optimize map", "map optimization", "lag", "laggy", "fps", "frame drop", "stutter", "microprofiler", "script profiler", "luau heap", "scene analysis", "oom", "mobile crash", "memory", "low memory", "serverlowmemorywarning", "draw call", "draw calls", "slim", "lod", "streamingenabled", "streamoutbehavior", "collisionfidelity", "renderfidelity", "bulkmoveto", "parallel", "actor", "native", "bandwidth", "ping", "overdraw", "shadow optimization"]
+    },
+    {
+      "name": "bloxills-ui",
+      "path": "skills/bloxills-ui",
+      "phase": 19,
+      "role": "domain",
+      "aliases": ["ui", "ux", "hud", "gui", "menu", "jelly"],
+      "keywords": ["ui", "ux", "gui", "hud", "menu", "screengui", "billboardgui", "surfacegui", "viewportframe", "stylesheet", "stylerule", "uistroke", "uigradient", "uiscale", "uishadow", "uidragdetector", "canvasgroup", "fusion", "vide", "react-lua", "roact", "button", "modal", "inventory ui", "shop ui", "daily rewards ui", "toast", "banner", "healthbar", "hotbar", "mobile ui", "feedback modal", "diegetic", "popup", "popout", "fade in", "fade out", "slide in", "slide out", "jelly", "jelly movement", "squash and stretch", "bouncy ui", "stagger", "ui animation", "ui tween", "localization", "accessibility", "contrast"]
+    },
+    {
+      "name": "bloxills-animation",
+      "path": "skills/bloxills-animation",
+      "phase": 20,
+      "role": "domain",
+      "aliases": ["anim", "animation", "animations", "camera", "rig"],
+      "keywords": ["animation", "animations", "animate", "animator", "moon animator", "r6", "r15", "motor6d", "bone", "ikcontrol", "ik", "spring", "viewmodel", "combat feel", "hitstop", "anticipation", "smear", "smear frame", "smear effect", "follow-through", "combo", "m1", "locomotion", "camera shake", "fov", "chase cam", "cutscene", "keyframe"]
+    },
+    {
+      "name": "bloxills-vfx",
+      "path": "skills/bloxills-vfx",
+      "phase": 21,
+      "role": "domain",
+      "aliases": ["vfx", "fx", "particles", "effects", "smear"],
+      "keywords": ["vfx", "fx", "particle", "particles", "particleemitter", "flipbook", "beam", "trail", "highlight", "aura", "slash", "smear", "smear effect", "afterimage", "flash step", "refraction", "distortion", "crater", "debris", "ground crack", "explosion", "shockwave", "impact frame", "sakuga", "lightning arc", "magic circle", "tornado", "vortex", "confetti", "reveal", "orb", "sparkle", "glow", "mesh vfx", "visual effect"]
+    },
+    {
+      "name": "bloxills-sfx",
+      "path": "skills/bloxills-sfx",
+      "phase": 22,
+      "role": "domain",
+      "aliases": ["sfx", "foley", "sound-effects", "soundfx"],
+      "keywords": ["sfx", "sound effect", "sound effects", "foley", "whoosh", "hit sound", "impact sound", "parry sound", "sword clang", "gunshot", "engine sound", "footstep", "footsteps", "ui sfx", "click sound", "level up sound", "pitch shift", "sidechain", "ducking", "sound design", "explosion sound", "thunder sound"]
+    },
+    {
+      "name": "bloxills-audio",
+      "path": "skills/bloxills-audio",
+      "phase": 23,
+      "role": "domain",
+      "aliases": ["audio", "sound", "music", "bgm"],
+      "keywords": ["audio", "sound", "sounds", "music", "bgm", "audioplayer", "audioemitter", "audiolistener", "wire", "reverb", "equalizer", "compressor", "audio bus", "audiofader", "spatial audio", "crossfade", "adaptive music", "volume slider"]
+    },
+    {
+      "name": "bloxills-admin",
+      "path": "skills/bloxills-admin",
+      "phase": 24,
+      "role": "domain",
+      "aliases": ["admin", "panel", "mod", "moderation", "cmdr"],
+      "keywords": ["admin", "admin panel", "panel", "moderation", "moderator", "cmdr", "centurion", "conch", "ban", "banasync", "unban", "kick", "mute", "spectate", "rbac", "permissions", "role", "audit log", "command bar", "announce", "live event"]
+    },
+    {
+      "name": "bloxills-audit",
+      "path": "skills/bloxills-audit",
+      "phase": 25,
+      "role": "verifier",
+      "aliases": ["audit", "verify", "check", "match", "review", "qa", "scorecard"],
+      "keywords": ["audit", "verify", "check", "match", "matched", "spec match", "review", "qa", "scorecard", "ready to publish", "ship ready", "is everything good", "check my game", "scan", "deprecated"]
+    }
+  ]
+}
